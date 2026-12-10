@@ -6,7 +6,6 @@ def validar_clave(usuario):
     """
     Valida la clave del usuario con 3 intentos.
     """
-
     intentos = 0
     clave_valida = False
 

@@ -2,7 +2,7 @@
     {
         "nombre_usuario": "juan_perez",
         "clave": "ff55ea1f43b01bbbdf0406ddfce11461c59eae5f3d03746211a9f1e63ec219f9",
-        "saldo": 50000.75,
+        "saldo": 50619.75,
         "cbu": "0104332181960013389083",
         "alias": "juan.perez",
         "nombre": "Juan",
@@ -14,7 +14,7 @@
     {
         "nombre_usuario": "maria_gomez",
         "clave": "debbbc7b0008eab9faadb377a9a5fec8a18f21183c6848ad21ba8c9234cfdf45",
-        "saldo": 125300.5,
+        "saldo": 124601.0,
         "cbu": "0863794026542351161559",
         "alias": "maria.gomez",
         "nombre": "Maria",
@@ -26,7 +26,7 @@
     {
         "nombre_usuario": "lucas_fernandez",
         "clave": "f77d4e75ae70350a1f806febe26f1ff8b8ea3a0786a077fcafbe7e180d0f3dec",
-        "saldo": 8900.0,
+        "saldo": 8980.5,
         "cbu": "0407816184959310341316",
         "alias": "lucas.fernandez",
         "nombre": "Lucas",
@@ -56,5 +56,29 @@
         "nombre_usuario": "admin_sistema",
         "clave": "0cb24e951e36b70ec514011c6b90d9f195c3add74a2ca0ef17f6ad505aef6ce5",
         "rol": "administrador"
+    },
+    {
+        "nombre_usuario": "facundo321",
+        "clave": "6d631bf3d9139c281c0bbe9ac1333269d2c1253f8a30da585cead5b9522c3ddd",
+        "saldo": 1000000,
+        "cbu": "0054454213778972619153",
+        "alias": "facundo.mp",
+        "nombre": "facundo",
+        "apellido": "trotta",
+        "dni": 45074716,
+        "fecha_nacimiento": "31-10-2003",
+        "rol": "cliente"
+    },
+    {
+        "nombre_usuario": "facundo777",
+        "clave": "6d631bf3d9139c281c0bbe9ac1333269d2c1253f8a30da585cead5b9522c3ddd",
+        "saldo": 10000,
+        "cbu": "0060314792847569341760",
+        "alias": "trotta.mp",
+        "nombre": "facundo",
+        "apellido": "trotta",
+        "dni": 45074716,
+        "fecha_nacimiento": "31-10-2003",
+        "rol": "cliente"
     }
 ]

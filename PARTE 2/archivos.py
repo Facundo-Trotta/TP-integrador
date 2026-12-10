@@ -13,7 +13,7 @@ def cargar_datos(ruta):
 
     return datos
 
-def guardar_datos(ruta, datos):
+def guardar_json(ruta, datos):
     """
     Guarda la lista de datos en un archivo JSON.
     """
